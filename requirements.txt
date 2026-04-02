@@ -1,0 +1,8 @@
+streamlit>=1.32.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pillow>=10.0.0
+requests>=2.31.0
+deepface>=0.0.93        # optional — emotion detection
+tf-keras>=2.16.0        # required by deepface
+opencv-python-headless>=4.9.0   # required by deepface
